@@ -1,0 +1,75 @@
+/* Sidebar container */
+.sidebar {
+  width: 220px;
+  background-color: #8c6750; /* theme color */
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.sidebar-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Menu list */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  flex: 1;
+}
+
+/* Menu items */
+.sidebar-menu li {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.sidebar-menu li a {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+/* Active menu item */
+.sidebar-menu li.active,
+.sidebar-menu li a:hover {
+  background-color: #a37c63;
+}
+
+/* Icon styling */
+.sidebar-menu li .icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* Logout button */
+.sidebar-menu li.logout {
+  margin-top: auto;
+  background-color: #6b4f3c;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.sidebar-menu li.logout:hover {
+  background-color: #5a3f2f;
+}
+
+.sidebar-menu li.logout .icon {
+  margin-right: 10px;
+}

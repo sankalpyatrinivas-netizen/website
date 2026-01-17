@@ -1,0 +1,238 @@
+/* Container */
+.staff-page {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+}
+
+/* Header */
+.staff-page h2 {
+  color: #8c6750;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Search and Add */
+.staff-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.staff-search {
+  width: 250px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.add-btn {
+  background-color: #8c6750;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #a57e65;
+}
+
+/* Table */
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.staff-table th,
+.staff-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.staff-table th {
+  background-color: #8c6750;
+  color: #fff;
+  font-weight: 600;
+}
+
+.staff-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Action Buttons */
+.view-btn, .edit-btn, .delete-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 16px;
+  transition: transform 0.1s;
+}
+
+.view-btn:hover {
+  color: #4caf50;
+  transform: scale(1.1);
+}
+
+.edit-btn:hover {
+  color: #2196f3;
+  transform: scale(1.1);
+}
+
+.delete-btn:hover {
+  color: #f44336;
+  transform: scale(1.1);
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.pagination button {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pagination button.active {
+  background-color: #8c6750;
+  color: #fff;
+  border: none;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Modals */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #8c6750;
+  text-align: center;
+}
+
+.modal-content form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  padding: 7px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.modal-buttons button[type="submit"] {
+  background-color: #8c6750;
+  color: #fff;
+}
+
+.modal-buttons .cancel-btn {
+  background-color: #ccc;
+  color: #333;
+}
+
+/* Staff Details Modal */
+.modal-content p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Dropdown (Select) Styling */
+.modal-content form select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+
+  /* Remove default browser arrow */
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  /* Custom arrow */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath fill='%238c6750' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+/* Hover & Focus effect */
+.modal-content form select:hover {
+  border-color: #8c6750;
+}
+
+.modal-content form select:focus {
+  outline: none;
+  border-color: #8c6750;
+  box-shadow: 0 0 0 2px rgba(140, 103, 80, 0.15);
+}
+
+/* Placeholder option style */
+.modal-content form select option[value=""] {
+  color: #999;
+}
